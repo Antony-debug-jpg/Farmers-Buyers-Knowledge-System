@@ -1,14 +1,21 @@
-
 # DIGITAL PLATFORM CONNECTING FARMERS TO BUYERS
+
+## 🎥 Project Demonstration Video
+
+Watch our 5-minute project demonstration video:
+
+[CLICK HERE TO WATCH THE PROJECT VIDEO](https://drive.google.com/file/d/1xp9jArmma89kVHcMY7unSBojsS-YktW5/view?usp=drivesdk)
+
+---
 
 ## Course
 CSS 2210 – Knowledge Representation and Reasoning
 
-## Student
-Frankline Antony Tumaini
+## Student Information
 
-## Registration Number
-C026-01-0984/2025
+| Student | Registration Number |
+|---|---|
+| Frankline Antony Tumaini | C026-01-0984/2025 |
 
 ## Project Description
 This project presents a knowledge-based system that connects farmers to potential buyers of agricultural products.
