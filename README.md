@@ -16,6 +16,8 @@ CSS 2210 – Knowledge Representation and Reasoning
 | Student | Registration Number |
 |---|---|
 | Frankline Antony Tumaini | C026-01-0984/2025 |
+| Bevyn Maticha | C026-01-0964/2025 |
+| Vivian Ndirangu | C026-01-0954/2025 |
 
 ## Project Description
 This project presents a knowledge-based system that connects farmers to potential buyers of agricultural products.
